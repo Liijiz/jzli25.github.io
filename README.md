@@ -1,2 +1,2 @@
-# jzli25.github.io
-Liijiz的个人主页
+# Liijiz.github.io
+
